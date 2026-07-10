@@ -1,0 +1,103 @@
+/* --- 1. CONFIGURACIÓN GENERAL --- */
+/* Reseteo universal para eliminar márgenes y rellenos por defecto */
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- 2. PALETA DE COLORES (Variables) --- */
+:root {
+    --color-primario: #2c3e50;
+    --color-secundario: #FAF9F6;
+    --color-acento: #e67e22; /* Color para resaltar detalles o links */
+}
+
+/* --- 3. FUENTES Y TIPOGRAFÍA --- */
+/* importación de la fuente Inter desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Abel&family=Inder&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/*font-family: "Inter", sans-serif;*/
+
+/* --- 4. ESTILOS DEL CUERPO --- */
+/* Estilos generales para el cuerpo del documento */
+body {
+    font-family: "Inter", sans-serif; /* ... tus estilos ... */
+    background-color: var(--color-secundario); /* Fondo */
+    color: var(--color-primario); /* <--- ¡Aquí estamos aplicando el color primario al texto del body! */
+    line-height: 1.6;
+    padding: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* --- 5. TIPOGRAFÍA Y JERARQUÍA --- */
+h1 {
+    font-size: 3rem;           /* Un tamaño impactante para el título principal */
+    font-weight: 700;          /* Grosor marcado para darle fuerza */
+    margin-bottom: 1.5rem;     /* Espacio inferior para separar el título del texto */
+    color: var(--color-primario); /* Mantiene la coherencia con tu paleta */
+}
+
+h2 {
+    font-size: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: var(--color-primario);
+}
+
+h3 {
+    font-size: 1.5rem;          /* Un poco más pequeño que el h2, pero más grande que el texto normal */
+    font-weight: 600;           /* Un peso intermedio para que destaque sin competir con los títulos principales */
+    margin-top: 1.5rem;
+    margin-bottom: 0.8rem;
+    color: var(--color-primario);
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem; /* Este espacio ayuda a que el texto no se sienta amontonado */
+}
+
+/* --- 6. NAVEGACIÓN --- */
+.menu-nav {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex;    /* Pone los enlaces uno al lado del otro */
+    gap: 1.5rem;      /* Espacio entre los enlaces */
+    margin-bottom: 2rem;
+}
+
+.menu-link {
+    text-decoration: none;
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+.menu-link:hover {
+    color: var(--color-acento); /* Un toque de color al pasar el mouse */
+}
+
+/* --- 7. LISTAS Y FOOTER --- */
+ul {
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem; /* Crea sangría profesional */
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-primario); /* Línea divisoria */
+    text-align: center;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
